@@ -22,17 +22,18 @@ This artifact is intended for **research and evaluation purposes**.
 
 ## 2. Repository Structure
 
+```text
 paper/
-├── figures/ Figures used in the paper
-├── tables/ Tables used in the paper
-└── paper.pdf Accepted / submitted paper
+├── figures/        Figures used in the paper
+├── tables/         Tables used in the paper
+└── paper.pdf       Accepted / submitted paper
 
 code/
 ├── semantic_index/ Implementation of the semantic index
-├── hybrid_index/ Hybrid semantic + structural index
-├── baselines/ Path-based baselines
-├── utils/ Shared utilities
-├── config/ Configuration files
+├── hybrid_index/   Hybrid semantic + structural index
+├── baselines/      Path-based baselines
+├── utils/          Shared utilities
+├── config/         Configuration files
 └── requirements.txt
 
 experiments/
@@ -42,13 +43,13 @@ experiments/
 └── ablation_sem_vs_hyb.py
 
 data/
-├── synthetic/ Automatically generated datasets
-├── real/ Small anonymized schema samples
+├── synthetic/      Automatically generated datasets
+├── real/           Small anonymized schema samples
 └── README.md
 
 results/
-├── raw/ Raw experimental outputs
-└── processed/ Aggregated results used for figures
+├── raw/            Raw experimental outputs
+└── processed/      Aggregated results used for figures
 
 scripts/
 ├── reproduce_all.sh
