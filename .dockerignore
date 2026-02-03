@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+results/raw/*
+results/processed/*
+paper/figures/*
+paper/tables/*
+.git/
+.gitignore

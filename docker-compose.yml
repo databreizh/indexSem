@@ -1,0 +1,12 @@
+services:
+  artifact:
+    build: .
+    container_name: semantic-indexing-artifact
+    working_dir: /app
+    volumes:
+      # Persist outputs on the host
+      - ./results:/app/results
+      - ./paper:/app/paper
+      # Optional: persist data if needed
+      - ./data:/app/data
+    command: ["sh", "scripts/reproduce_all.sh"]

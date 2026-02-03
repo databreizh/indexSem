@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this artifact in your research, please cite the associated paper."
+
+title: "From JSON Paths to Semantic Labels: Indexing Semi-Structured Data by Meaning – Artifact"
+
+authors:
+  - family-names: "Escalière"
+    given-names: "Sans"
+    affiliation: "University of Rennes, IRISA, France"
+    orcid: "https://orcid.org/0009-0006-3961-5725"
+
+version: "0.1.0"
+
+date-released: "2026-01-05"
+
+repository-code: "https://github.com/databreizh/indexSem"
+
+keywords:
+  - semantic indexing
+  - json schema
+  - schema matching
+  - information retrieval
+  - research artifact
+
+license: "Apache-2.0"
+
+preferred-citation:
+  type: article
+  title: "From JSON Paths to Semantic Labels: Indexing Semi-Structured Data by Meaning"
+  authors:
+    - family-names: "Sans"
+      given-names: "Virginie"
+  year: 2027
+  journal: "<under review>"
